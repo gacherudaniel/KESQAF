@@ -1,5 +1,6 @@
 project:
   type: book
+  output-dir: _book
 
 book:
   title: "Kenya Statistical Quality Assurance Framework (KeSQAF)"
@@ -7,11 +8,22 @@ book:
   date: "2026-01-04"
   chapters:
     - index.qmd
+    - foreword.qmd
+    - acknowledgements.qmd
+    - acronyms.qmd
+    - key-terms.qmd
+    - introduction.qmd
+    - quality-concepts.qmd
+    - quality-context.qmd
     - quality-context-concepts.qmd
     - statistical-system.qmd
     - quality-assurance-principles.qmd
     - implementation.qmd
     - references.qmd
+    - annex1.qmd
+    - annex2.qmd
+    - annex3.qmd
+    - annex4.qmd
   search: true
   sidebar:
     style: "docked"
